@@ -1,0 +1,4 @@
+# Example schedule for a Linux machine configured to use UTC.
+# Run the CRM scan daily at 11:15 UTC.
+# Replace the folder path and keep the API key in a private crm.env file.
+15 11 * * * cd /absolute/path/bellhaven-crm-reconciliation && . ./crm.env && /usr/bin/python3 reconcile.py >> reconcile.log 2>&1
